@@ -21,6 +21,7 @@
         <revision>2.0.0-SNAPSHOT</revision>
         <main.basedir>${basedir}</main.basedir>
         <java.version>17</java.version>
+        <maven.deploy.skip>true</maven.deploy.skip>
 
         <commons-io.version>2.21.0</commons-io.version>
         <commoms-lang3.version>3.20.0</commoms-lang3.version>
@@ -142,6 +143,17 @@
     </scm>
 
     <repositories>
+        <repository>
+            <id>central-portal-snapshots</id>
+            <name>Central Portal Snapshots</name>
+            <url>https://central.sonatype.com/repository/maven-snapshots/</url>
+            <releases>
+                <enabled>false</enabled>
+            </releases>
+            <snapshots>
+                <enabled>true</enabled>
+            </snapshots>
+        </repository>
         <repository>
             <id>euler-repo-maven-snapshots</id>
             <name>Snapshot Repository for Euler Projects</name>

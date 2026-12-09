@@ -13,6 +13,7 @@
     <description>A SSH util collection</description>
 
     <properties>
+        <maven.deploy.skip>false</maven.deploy.skip>
         <netty.version>4.1.111.Final</netty.version>
         <spring-integration.version>6.3.0</spring-integration.version>
         <apache-sshd.version>2.12.1</apache-sshd.version>

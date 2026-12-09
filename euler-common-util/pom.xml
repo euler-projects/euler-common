@@ -11,6 +11,10 @@
     <url>https://eulerproject.io</url>
     <description>A useful code collection</description>
 
+    <properties>
+        <maven.deploy.skip>false</maven.deploy.skip>
+    </properties>
+
     <dependencies>
         <dependency>
             <groupId>jakarta.annotation</groupId>

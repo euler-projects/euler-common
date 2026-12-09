@@ -11,6 +11,11 @@
     <name>euler-common-json</name>
     <url>https://eulerproject.io</url>
     <description>A useful json util collection</description>
+
+    <properties>
+        <maven.deploy.skip>false</maven.deploy.skip>
+    </properties>
+
     <dependencies>
         <dependency>
             <groupId>tools.jackson.core</groupId>

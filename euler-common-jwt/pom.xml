@@ -12,6 +12,7 @@
     <description>A useful code collection</description>
 
     <properties>
+        <maven.deploy.skip>false</maven.deploy.skip>
         <junit.version>4.13.2</junit.version>
     </properties>
 

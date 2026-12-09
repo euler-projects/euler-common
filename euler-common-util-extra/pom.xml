@@ -12,6 +12,7 @@
     <description>A useful code collection</description>
 
     <properties>
+        <maven.deploy.skip>false</maven.deploy.skip>
         <commons-lang3.version>3.20.0</commons-lang3.version>
         <pinyin4j.version>2.5.1</pinyin4j.version>
         <javax.mail-api.version>1.5.5</javax.mail-api.version>
