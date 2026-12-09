@@ -154,16 +154,5 @@
                 <enabled>true</enabled>
             </snapshots>
         </repository>
-        <repository>
-            <id>euler-repo-maven-snapshots</id>
-            <name>Snapshot Repository for Euler Projects</name>
-            <url>https://repo.eulerproject.io/repository/maven-snapshots/</url>
-            <releases>
-                <enabled>false</enabled>
-            </releases>
-            <snapshots>
-                <enabled>true</enabled>
-            </snapshots>
-        </repository>
     </repositories>
 </project>
